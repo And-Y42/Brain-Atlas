@@ -2,7 +2,7 @@
   "name": "atlas-viewer",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://{And-Y42}.github.io/{Brain-Atlas}",
+  "homepage": "https://And-Y42.github.io/Brain-Atlas",
   "type": "module",
   "scripts": {
     "dev": "vite",
