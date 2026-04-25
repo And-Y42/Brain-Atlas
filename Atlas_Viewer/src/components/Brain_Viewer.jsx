@@ -1,9 +1,11 @@
 import { useRef, Suspense } from "react"
-import { Canvas, useFrame } from "@react-three/fiber"
+import { Canvas } from "@react-three/fiber"
 import { useGLTF, OrbitControls } from "@react-three/drei"
 
+useGLTF.preload('${import.meta.env.BASE_URL}models/human-brain.glb')
+
 function Brain() {
-    const { scene } = useGLTF('/models/human-brain.glb')
+    const { scene } = useGLTF('${import.meta.env.BASE_URL}models/human-brain.glb')
     const ref = useRef()
     
     return (
@@ -31,4 +33,3 @@ export default function BrainViewer() {
     )
 }
 
-useGLTF.preload('models/human-brain.glb')
